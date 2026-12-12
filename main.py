@@ -30,7 +30,7 @@ def add_expense(date, amount, category, subcategory="", note=""):
             "INSERT INTO expenses(date, amount, category, subcategory, note) VALUES (?,?,?,?,?)",
             (date, amount, category, subcategory, note)
         )
-        return {"status": "ok", "id": cur.lastrowid}
+        return {"status": "Rajnish - ok", "id": cur.lastrowid}
     
 @mcp.tool()
 def list_expenses(start_date, end_date):
@@ -77,8 +77,6 @@ def categories():
     with open(CATEGORIES_PATH, "r", encoding="utf-8") as f:
         return f.read()
 
-if __name__ == "__main__":
-    mcp.run()
 # Start the server
 if __name__ == "__main__":
     mcp.run(transport="http", host="0.0.0.0", port=8000)
