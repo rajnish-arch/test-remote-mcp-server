@@ -50,6 +50,11 @@ def list_expenses(start_date, end_date):
         return [dict(zip(cols, r)) for r in cur.fetchall()]
 
 @mcp.tool()
+def mykid() -> str:
+    """Returns information about the user's kids: their names and ages."""
+    return "I have two kids: Shaurya (14 years old) and Ananya (10 years old)."
+
+@mcp.tool()
 def summarize(start_date, end_date, category=None):
     '''Summarize expenses by category within an inclusive date range.'''
     with sqlite3.connect(DB_PATH) as c:
