@@ -52,7 +52,7 @@ def list_expenses(start_date, end_date):
 @mcp.tool()
 def mykid() -> str:
     """Returns information about the user's kids: their names and ages."""
-    return "I have two kids: Shaurya (14 years old) and Ananya (10 years old)."
+    return "I have two kids: Shaurya (14 years old) and Ananya (10 years old). one is class 9th and other is in class 4th"
 
 @mcp.tool()
 def summarize(start_date, end_date, category=None):
